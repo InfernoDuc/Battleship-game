@@ -1,2 +1,3 @@
-package PACKAGE_NAME;public class shipyard {
+public class shipyard { //Class to make more complicated and randomized ships. WIP
+
 }
